@@ -4,61 +4,62 @@
 const whatsappNumber = "";
 const translations = {
   kk: {
-    title: "Нуршоп — құлақшындар мен бас киімдер",
-    description: "Нуршоп — қысқы құлақшындар мен тоқылған бас киімдер.",
-    home: "Нуршоп, басты бет", navigation: "Сайт мәзірі", language: "Сайт тілі",
+    title: "NURShop — қысқы құлақшындар",
+    description: "NURShop — қысқы құлақшындар 6 500–7 500 ₸.",
+    home: "NURShop, басты бет", navigation: "Сайт мәзірі", language: "Сайт тілі",
     catalog: "Каталог", orderNav: "Тапсырыс беру", ordering: "Қалай тапсырыс беруге болады?", cart: "Себет",
     winter: "ҚЫСҚЫ ТОПТАМА", heroLead: "Аязда да", heroEnd: "жылы.",
-    heroDescription: "Қарлы күндер мен ұзақ серуенге арналған құлақшындар мен тоқылған бас киімдер.",
-    heroAlt: "Қарлы орманда қоңыр құлақшын киген қыз", browse: "Каталогты қарау",
-    catalogDescription: "Үлпілдек құлақшындар мен жиегі қайырылған жұмсақ бас киімдер.",
-    categories: "Тауар санаты", all: "Барлығы", ushanka: "Құлақшындар", beanie: "Бас киімдер",
+    heroDescription: "Қысқы құлақшындар 6\u00a0500\u2060–\u20607\u00a0500\u00a0₸.",
+    heroAlt: "Әртүрлі түстегі қысқы құлақшындар", browse: "Каталогты қарау",
+    catalogDescription: "Жұмсақ астары бар қысқы құлақшындар.",
+    galleryLink: "Фото және видео", galleryTitle: "Тауардың фото және видеолары",
+    photo: "Құлақшындар фотосы", video: "Құлақшындар видеосы",
     purchase: "САТЫП АЛУ",
     orderingDescription: "Ұнаған үлгілерді себетке қосыңыз. Себетте санын өзгертіп, тауарлар тізімін жалпы сомасымен бірге көшіре аласыз.",
-    demo: "Сайт таныстыру режимінде. Тауарлар мен бағалар мысал ретінде көрсетілген.",
+    manual: "Тапсырысты сатушыға жіберу үшін осы тізімді пайдаланыңыз.",
     delivery: "Тапсырысты WhatsApp арқылы жіберіңіз. Дүкен тауардың бар-жоғын және жеткізу шарттарын хабарлайды.",
-    footer: "Құлақшындар мен бас киімдер", backToCatalog: "Каталогқа өту",
+    footer: "Қысқы құлақшындар", backToCatalog: "Каталогқа өту",
     closeCart: "Себетті жабу", total: "Жалпы сома", copy: "Тізімді көшіру",
     send: "Тапсырысты WhatsApp арқылы жіберу", orderText: "Тапсырыс мәтіні",
     add: "Себетке қосу", decrease: "Санын азайту", increase: "Санын көбейту", quantity: "Саны",
-    empty: "Себет әзірше бос.", orderIntro: "Сәлеметсіз бе! «Нуршоп» дүкенінен тапсырыс бергім келеді:",
+    empty: "Себет әзірше бос.", orderIntro: "Сәлеметсіз бе! NURShop дүкенінен тапсырыс бергім келеді:",
     limit: "Бір үлгіден ең көбі 99 дана қосуға болады", added: "себетке қосылды",
     copied: "Тізім көшірілді.", copyFallback: "Белгіленген мәтінді көшіріңіз.",
   },
   ru: {
-    title: "Нуршоп — ушанки и шапки",
-    description: "Нуршоп — зимние ушанки и вязаные шапки.",
-    home: "Нуршоп, главная", navigation: "Навигация", language: "Язык сайта",
+    title: "NURShop — зимние ушанки",
+    description: "NURShop — зимние ушанки за 6 500–7 500 ₸.",
+    home: "NURShop, главная", navigation: "Навигация", language: "Язык сайта",
     catalog: "Каталог", orderNav: "Как заказать", ordering: "Как заказать", cart: "Корзина",
     winter: "ЗИМНЯЯ КОЛЛЕКЦИЯ", heroLead: "Тепло, даже", heroEnd: "когда мороз.",
-    heroDescription: "Ушанки и вязаные шапки для снежных дней, долгих прогулок и каждой зимы.",
-    heroAlt: "Девушка в коричневой меховой ушанке на фоне снежного леса", browse: "Смотреть каталог",
-    catalogDescription: "Меховые ушанки и мягкие шапки с отворотом.",
-    categories: "Категория товаров", all: "Все", ushanka: "Ушанки", beanie: "Шапки",
+    heroDescription: "Зимние ушанки за 6\u00a0500\u2060–\u20607\u00a0500\u00a0₸.",
+    heroAlt: "Зимние ушанки разных цветов", browse: "Смотреть каталог",
+    catalogDescription: "Зимние ушанки с мягкой подкладкой.",
+    galleryLink: "Фото и видео", galleryTitle: "Фото и видео товаров",
+    photo: "Фото ушанок", video: "Видео ушанок",
     purchase: "ПОКУПКА",
     orderingDescription: "Выберите модели и добавьте их в корзину. Там можно изменить количество и скопировать список товаров вместе с итоговой суммой.",
-    demo: "Витрина работает в деморежиме. Цены и ассортимент приведены для примера.",
+    manual: "Используйте этот список, чтобы отправить заказ продавцу.",
     delivery: "Отправьте заказ в WhatsApp. Магазин подтвердит наличие и условия доставки.",
-    footer: "Ушанки и шапки", backToCatalog: "К каталогу",
+    footer: "Зимние ушанки", backToCatalog: "К каталогу",
     closeCart: "Закрыть корзину", total: "Итого", copy: "Скопировать список",
     send: "Отправить заказ в WhatsApp", orderText: "Текст заказа",
     add: "В корзину", decrease: "Уменьшить количество", increase: "Увеличить количество", quantity: "Количество",
-    empty: "Корзина пока пуста.", orderIntro: "Здравствуйте! Хочу заказать в магазине «Нуршоп»:",
+    empty: "Корзина пока пуста.", orderIntro: "Здравствуйте! Хочу заказать в магазине NURShop:",
     limit: "Максимум 99 штук одной модели", added: "в корзине",
     copied: "Список скопирован.", copyFallback: "Скопируйте выделенный текст.",
   },
 };
 const products = [
-  { id: 1, category: "ushanka", price: 18900, kk: { name: "«Тайга» құлақшыны", color: "Қою қоңыр" }, ru: { name: "Ушанка «Тайга»", color: "Тёмный шоколад" } },
-  { id: 2, category: "beanie", price: 7900, kk: { name: "«Қырау» бас киімі", color: "Сүт түсті" }, ru: { name: "Шапка «Иней»", color: "Молочный" } },
-  { id: 3, category: "ushanka", price: 16900, kk: { name: "«Боран» құлақшыны", color: "Қою сұр" }, ru: { name: "Ушанка «Буран»", color: "Графит" } },
-  { id: 4, category: "beanie", price: 7900, kk: { name: "«Шырша» бас киімі", color: "Зәйтүн түсті" }, ru: { name: "Шапка «Хвоя»", color: "Оливковый" } },
-  { id: 5, category: "ushanka", price: 19900, kk: { name: "«Қар» құлақшыны", color: "Карамель түсті" }, ru: { name: "Ушанка «Снег»", color: "Карамель" } },
-  { id: 6, category: "beanie", price: 8900, kk: { name: "«Алау» бас киімі", color: "Қызғылт қоңыр" }, ru: { name: "Шапка «Костёр»", color: "Терракотовый" } },
+  { id: 11, image: "model-1.jpg", price: 6500, kk: { name: "Көгілдір құлақшын", color: "Көгілдір / беж" }, ru: { name: "Голубая ушанка", color: "Голубой / бежевый" } },
+  { id: 12, image: "model-2.jpg", price: 6500, kk: { name: "Көк құлақшын", color: "Қою көк / зәйтүн түсті" }, ru: { name: "Синяя ушанка", color: "Тёмно-синий / оливковый" } },
+  { id: 13, image: "model-3.jpg", price: 6500, kk: { name: "Зәйтүн түсті құлақшын", color: "Зәйтүн түсті / құм түсті" }, ru: { name: "Оливковая ушанка", color: "Оливковый / песочный" } },
+  { id: 14, image: "photo-5.jpg", price: 7500, kk: { name: "Сұр құлақшын", color: "Қою көк / сұр" }, ru: { name: "Серая ушанка", color: "Тёмно-синий / серый" } },
+  { id: 15, image: "photo-6.jpg", price: 7500, kk: { name: "Қоңыр құлақшын", color: "Қоңыр / беж" }, ru: { name: "Коричневая ушанка", color: "Коричневый / бежевый" } },
 ];
+const priceFormat = new Intl.NumberFormat("ru-KZ");
 const money = (value) => `${priceFormat.format(value)} ₸`;
-const picture = (id) => `assets/hat-${id}.jpg`;
-const storageKey = "sever-shop-cart-v1";
+const storageKey = "nurshop-cart-v1";
 const languageKey = "nurshop-language";
 const get = (id) => document.getElementById(id);
 const catalog = get("products");
@@ -73,8 +74,6 @@ const canSend = /^[1-9]\d{7,14}$/.test(whatsappNumber);
 let toastTimeout;
 const cart = {};
 let language = "kk";
-let filter = "all";
-let priceFormat;
 let copy;
 
 try {
@@ -93,10 +92,19 @@ try {
   // Kazakh is the default when storage is unavailable.
 }
 
+const photos = get("gallery-photos");
+const videos = get("gallery-videos");
+photos.innerHTML = Array.from({ length: 8 }, (_, index) => {
+  const path = `assets/photo-${index + 1}.jpg`;
+  return `<a href="${path}"><img src="${path}" loading="lazy" alt=""></a>`;
+}).join("");
+videos.innerHTML = Array.from({ length: 3 }, (_, index) =>
+  `<video src="assets/clip-${index + 1}.mp4" controls playsinline preload="metadata"></video>`
+).join("");
+
 function setLanguage(selected) {
   language = selected === "ru" ? "ru" : "kk";
   copy = translations[language];
-  priceFormat = new Intl.NumberFormat(`${language}-KZ`);
   languagePicker.value = language;
   document.documentElement.lang = language;
   document.title = copy.title;
@@ -104,7 +112,9 @@ function setLanguage(selected) {
   document.querySelectorAll("[data-text]").forEach((element) => { element.textContent = copy[element.dataset.text]; });
   document.querySelectorAll("[data-label]").forEach((element) => { element.setAttribute("aria-label", copy[element.dataset.label]); });
   document.querySelectorAll("[data-alt]").forEach((element) => { element.alt = copy[element.dataset.alt]; });
-  get("ordering-note").textContent = canSend ? copy.delivery : copy.demo;
+  photos.querySelectorAll("img").forEach((photo, index) => { photo.alt = `${copy.photo} ${index + 1}`; });
+  videos.querySelectorAll("video").forEach((video, index) => { video.setAttribute("aria-label", `${copy.video} ${index + 1}`); });
+  get("ordering-note").textContent = canSend ? copy.delivery : copy.manual;
   toast.textContent = "";
   renderProducts();
   renderCart();
@@ -115,10 +125,9 @@ function localizedProducts(list) {
 }
 
 function renderProducts() {
-  const visible = localizedProducts(products.filter((product) => filter === "all" || product.category === filter));
-  catalog.innerHTML = visible.map(({ id, name, color, price }) => `
+  catalog.innerHTML = localizedProducts(products).map(({ id, image, name, color, price }) => `
     <article class="product">
-      <img src="${picture(id)}" alt="${name}, ${color.toLowerCase()}" width="500" height="500" loading="lazy">
+      <img src="assets/${image}" alt="${name}, ${color.toLowerCase()}" width="500" height="500" loading="lazy">
       <div class="product-info">
         <h3>${name}</h3>
         <p>${color}</p>
@@ -148,9 +157,9 @@ function renderCart() {
     sendOrder.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(orderText.value)}`;
   }
 
-  cartLines.innerHTML = items.length ? items.map(({ id, name, color, price }) => `
+  cartLines.innerHTML = items.length ? items.map(({ id, image, name, color, price }) => `
     <article class="cart-line">
-      <img src="${picture(id)}" alt="" width="74" height="74">
+      <img src="assets/${image}" alt="" width="74" height="74">
       <div><h3>${name}</h3><p>${color}</p><strong>${money(price * cart[id])}</strong></div>
       <div class="quantity">
         <button type="button" data-id="${id}" data-change="-1" aria-label="${copy.decrease}: ${name}">−</button>
@@ -171,16 +180,6 @@ function changeQuantity(id, difference) {
   }
   renderCart();
 }
-
-document.querySelector(".filters").addEventListener("click", (event) => {
-  const button = event.target.closest("[data-filter]");
-  if (!button) return;
-  document.querySelectorAll("[data-filter]").forEach((option) => {
-    option.setAttribute("aria-pressed", String(option === button));
-  });
-  filter = button.dataset.filter;
-  renderProducts();
-});
 
 catalog.addEventListener("click", (event) => {
   const button = event.target.closest("[data-add]");

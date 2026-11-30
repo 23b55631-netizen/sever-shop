@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f5ee">
-  <meta name="description" content="Нуршоп — қысқы құлақшындар мен тоқылған бас киімдер.">
-  <title>Нуршоп — құлақшындар мен бас киімдер</title>
+  <meta name="description" content="NURShop — қысқы құлақшындар 6 500–7 500 ₸.">
+  <title>NURShop — қысқы құлақшындар</title>
   <link rel="stylesheet" href="styles.css">
   <script src="shop.js" defer></script>
 </head>
 <body>
   <header class="header" id="top">
     <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="Нуршоп, басты бет" data-label="home"><span aria-hidden="true">✳</span> Нуршоп</a>
+      <a class="logo" href="#top" aria-label="NURShop, басты бет" data-label="home"><span aria-hidden="true">✳</span> NURShop</a>
       <nav class="nav" aria-label="Сайт мәзірі" data-label="navigation">
         <a href="#catalog" data-text="catalog">Каталог</a>
         <a href="#ordering" data-text="orderNav">Тапсырыс беру</a>
@@ -31,25 +31,30 @@
       <div class="hero-copy">
         <p class="eyebrow"><span aria-hidden="true"></span><b data-text="winter">ҚЫСҚЫ ТОПТАМА</b></p>
         <h1 id="hero-title"><span data-text="heroLead">Аязда да</span><br> <em data-text="heroEnd">жылы.</em></h1>
-        <p class="hero-description" data-text="heroDescription">Қарлы күндер мен ұзақ серуенге арналған құлақшындар мен тоқылған бас киімдер.</p>
+        <p class="hero-description" data-text="heroDescription">Қысқы құлақшындар 6 500⁠–⁠7 500 ₸.</p>
         <a class="button primary" href="#catalog" data-text="browse">Каталогты қарау</a>
       </div>
-      <img class="hero-image" src="assets/hero.jpg" alt="Қарлы орманда қоңыр құлақшын киген қыз" data-alt="heroAlt" fetchpriority="high">
+      <img class="hero-image" src="assets/photo-3.jpg" alt="Әртүрлі түстегі қысқы құлақшындар" data-alt="heroAlt" fetchpriority="high">
     </section>
     <section class="container catalog" id="catalog" aria-labelledby="catalog-title">
       <div class="section-heading">
         <div>
           <h2 id="catalog-title" data-text="catalog">Каталог</h2>
-          <p data-text="catalogDescription">Үлпілдек құлақшындар мен жиегі қайырылған жұмсақ бас киімдер.</p>
+          <p data-text="catalogDescription">Жұмсақ астары бар қысқы құлақшындар.</p>
         </div>
-        <div class="filters" role="group" aria-label="Тауар санаты" data-label="categories">
-          <button type="button" data-filter="all" data-text="all" aria-pressed="true">Барлығы</button>
-          <button type="button" data-filter="ushanka" data-text="ushanka" aria-pressed="false">Құлақшындар</button>
-          <button type="button" data-filter="beanie" data-text="beanie" aria-pressed="false">Бас киімдер</button>
-        </div>
+        <a class="button" href="#gallery" data-text="galleryLink">Фото және видео</a>
       </div>
       <div class="products" id="products"></div>
       <noscript>Каталог пен себетті пайдалану үшін JavaScript қосыңыз. Включите JavaScript для просмотра каталога и корзины.</noscript>
+    </section>
+    <section class="container gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="gallery-title" data-text="galleryTitle">Тауардың фото және видеолары</h2>
+        </div>
+      </div>
+      <div class="gallery-videos" id="gallery-videos"></div>
+      <div class="gallery-photos" id="gallery-photos"></div>
     </section>
     <section class="container ordering" id="ordering" aria-labelledby="ordering-title">
       <div class="ordering-inner">
@@ -59,14 +64,14 @@
         </div>
         <div>
           <p data-text="orderingDescription">Ұнаған үлгілерді себетке қосыңыз. Себетте санын өзгертіп, тауарлар тізімін жалпы сомасымен бірге көшіре аласыз.</p>
-          <p id="ordering-note" data-text="demo">Сайт таныстыру режимінде. Тауарлар мен бағалар мысал ретінде көрсетілген.</p>
+          <p id="ordering-note">Тауар тізімін сатушыға жіберу үшін себеттен көшіріп алыңыз.</p>
         </div>
       </div>
     </section>
   </main>
   <footer class="container footer">
-    <a class="logo" href="#top" aria-label="Нуршоп, басты бет" data-label="home"><span aria-hidden="true">✳</span> Нуршоп</a>
-    <p data-text="footer">Құлақшындар мен бас киімдер</p>
+    <a class="logo" href="#top" aria-label="NURShop, басты бет" data-label="home"><span aria-hidden="true">✳</span> NURShop</a>
+    <p data-text="footer">Қысқы құлақшындар</p>
     <a href="#catalog" data-text="backToCatalog">Каталогқа өту</a>
   </footer>
   <div class="toast" id="toast" role="status"></div>
