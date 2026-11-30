@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ee">
+  <meta name="description" content="Север — зимние ушанки и вязаные шапки.">
+  <title>СЕВЕР — ушанки и шапки</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Север, главная"><span aria-hidden="true">✳</span> СЕВЕР</a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#ordering">Как заказать</a>
+      </nav>
+      <button class="cart-button" id="open-cart" type="button">Корзина <span id="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> ЗИМНЯЯ КОЛЛЕКЦИЯ</p>
+        <h1 id="hero-title">Тепло, даже<br> <em>когда мороз.</em></h1>
+        <p class="hero-description">Ушанки и вязаные шапки для снежных дней, долгих прогулок и каждой зимы.</p>
+        <a class="button primary" href="#catalog">Смотреть каталог</a>
+      </div>
+      <img class="hero-image" src="assets/hero.jpg" alt="Девушка в коричневой меховой ушанке на фоне снежного леса" fetchpriority="high">
+    </section>
+    <section class="container catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <h2 id="catalog-title">Каталог</h2>
+          <p>Меховые ушанки и мягкие шапки с отворотом.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Категория товаров">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="ushanka" aria-pressed="false">Ушанки</button>
+          <button type="button" data-filter="beanie" aria-pressed="false">Шапки</button>
+        </div>
+      </div>
+      <div class="products" id="products"></div>
+      <noscript>Включите JavaScript, чтобы посмотреть каталог и воспользоваться корзиной.</noscript>
+    </section>
+    <section class="container ordering" id="ordering" aria-labelledby="ordering-title">
+      <div class="ordering-inner">
+        <div>
+          <p class="eyebrow"><span></span> ПОКУПКА</p>
+          <h2 id="ordering-title">Как заказать</h2>
+        </div>
+        <div>
+          <p>Выберите модели и добавьте их в корзину. Там можно изменить количество и скопировать список товаров вместе с итоговой суммой.</p>
+          <p id="ordering-note">Витрина работает в деморежиме. Цены и ассортимент приведены для примера.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container footer">
+    <a class="logo" href="#top" aria-label="Север, главная"><span aria-hidden="true">✳</span> СЕВЕР</a>
+    <p>Ушанки и шапки</p>
+    <a href="#catalog">К каталогу</a>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog class="drawer" id="cart" aria-labelledby="cart-title">
+    <div class="drawer-inner">
+      <div class="drawer-header">
+        <h2 id="cart-title">Корзина</h2>
+        <form method="dialog"><button class="icon-button" type="submit" aria-label="Закрыть корзину" autofocus>×</button></form>
+      </div>
+      <div class="cart-lines" id="cart-lines"></div>
+      <div class="drawer-footer" id="drawer-footer" hidden>
+        <div class="total"><span>Итого</span><strong id="total">0 ₸</strong></div>
+        <button class="button primary" id="copy-order" type="button">Скопировать список</button>
+        <a class="button primary" id="send-order" target="_blank" rel="noopener noreferrer" hidden>Отправить заказ в WhatsApp</a>
+        <p class="copy-feedback" id="copy-feedback" role="status"></p>
+        <textarea id="order-text" aria-label="Текст заказа" readonly hidden></textarea>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
