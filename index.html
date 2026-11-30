@@ -1,82 +1,88 @@
 <!doctype html>
-<html lang="ru">
+<html lang="kk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f5ee">
-  <meta name="description" content="Север — зимние ушанки и вязаные шапки.">
-  <title>СЕВЕР — ушанки и шапки</title>
+  <meta name="description" content="Нуршоп — қысқы құлақшындар мен тоқылған бас киімдер.">
+  <title>Нуршоп — құлақшындар мен бас киімдер</title>
   <link rel="stylesheet" href="styles.css">
   <script src="shop.js" defer></script>
 </head>
 <body>
   <header class="header" id="top">
     <div class="container header-inner">
-      <a class="logo" href="#top" aria-label="Север, главная"><span aria-hidden="true">✳</span> СЕВЕР</a>
-      <nav class="nav" aria-label="Навигация">
-        <a href="#catalog">Каталог</a>
-        <a href="#ordering">Как заказать</a>
+      <a class="logo" href="#top" aria-label="Нуршоп, басты бет" data-label="home"><span aria-hidden="true">✳</span> Нуршоп</a>
+      <nav class="nav" aria-label="Сайт мәзірі" data-label="navigation">
+        <a href="#catalog" data-text="catalog">Каталог</a>
+        <a href="#ordering" data-text="orderNav">Тапсырыс беру</a>
       </nav>
-      <button class="cart-button" id="open-cart" type="button">Корзина <span id="cart-count">0</span></button>
+      <div class="header-actions">
+        <select id="language" aria-label="Сайт тілі" data-label="language">
+          <option value="kk" lang="kk">ҚАЗ</option>
+          <option value="ru" lang="ru">РУС</option>
+        </select>
+        <button class="cart-button" id="open-cart" type="button"><span data-text="cart">Себет</span> <span id="cart-count">0</span></button>
+      </div>
     </div>
   </header>
   <main>
     <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> ЗИМНЯЯ КОЛЛЕКЦИЯ</p>
-        <h1 id="hero-title">Тепло, даже<br> <em>когда мороз.</em></h1>
-        <p class="hero-description">Ушанки и вязаные шапки для снежных дней, долгих прогулок и каждой зимы.</p>
-        <a class="button primary" href="#catalog">Смотреть каталог</a>
+        <p class="eyebrow"><span aria-hidden="true"></span><b data-text="winter">ҚЫСҚЫ ТОПТАМА</b></p>
+        <h1 id="hero-title"><span data-text="heroLead">Аязда да</span><br> <em data-text="heroEnd">жылы.</em></h1>
+        <p class="hero-description" data-text="heroDescription">Қарлы күндер мен ұзақ серуенге арналған құлақшындар мен тоқылған бас киімдер.</p>
+        <a class="button primary" href="#catalog" data-text="browse">Каталогты қарау</a>
       </div>
-      <img class="hero-image" src="assets/hero.jpg" alt="Девушка в коричневой меховой ушанке на фоне снежного леса" fetchpriority="high">
+      <img class="hero-image" src="assets/hero.jpg" alt="Қарлы орманда қоңыр құлақшын киген қыз" data-alt="heroAlt" fetchpriority="high">
     </section>
     <section class="container catalog" id="catalog" aria-labelledby="catalog-title">
       <div class="section-heading">
         <div>
-          <h2 id="catalog-title">Каталог</h2>
-          <p>Меховые ушанки и мягкие шапки с отворотом.</p>
+          <h2 id="catalog-title" data-text="catalog">Каталог</h2>
+          <p data-text="catalogDescription">Үлпілдек құлақшындар мен жиегі қайырылған жұмсақ бас киімдер.</p>
         </div>
-        <div class="filters" role="group" aria-label="Категория товаров">
-          <button type="button" data-filter="all" aria-pressed="true">Все</button>
-          <button type="button" data-filter="ushanka" aria-pressed="false">Ушанки</button>
-          <button type="button" data-filter="beanie" aria-pressed="false">Шапки</button>
+        <div class="filters" role="group" aria-label="Тауар санаты" data-label="categories">
+          <button type="button" data-filter="all" data-text="all" aria-pressed="true">Барлығы</button>
+          <button type="button" data-filter="ushanka" data-text="ushanka" aria-pressed="false">Құлақшындар</button>
+          <button type="button" data-filter="beanie" data-text="beanie" aria-pressed="false">Бас киімдер</button>
         </div>
       </div>
       <div class="products" id="products"></div>
-      <noscript>Включите JavaScript, чтобы посмотреть каталог и воспользоваться корзиной.</noscript>
+      <noscript>Каталог пен себетті пайдалану үшін JavaScript қосыңыз. Включите JavaScript для просмотра каталога и корзины.</noscript>
     </section>
     <section class="container ordering" id="ordering" aria-labelledby="ordering-title">
       <div class="ordering-inner">
         <div>
-          <p class="eyebrow"><span></span> ПОКУПКА</p>
-          <h2 id="ordering-title">Как заказать</h2>
+          <p class="eyebrow"><span aria-hidden="true"></span><b data-text="purchase">САТЫП АЛУ</b></p>
+          <h2 id="ordering-title" data-text="ordering">Қалай тапсырыс беруге болады?</h2>
         </div>
         <div>
-          <p>Выберите модели и добавьте их в корзину. Там можно изменить количество и скопировать список товаров вместе с итоговой суммой.</p>
-          <p id="ordering-note">Витрина работает в деморежиме. Цены и ассортимент приведены для примера.</p>
+          <p data-text="orderingDescription">Ұнаған үлгілерді себетке қосыңыз. Себетте санын өзгертіп, тауарлар тізімін жалпы сомасымен бірге көшіре аласыз.</p>
+          <p id="ordering-note" data-text="demo">Сайт таныстыру режимінде. Тауарлар мен бағалар мысал ретінде көрсетілген.</p>
         </div>
       </div>
     </section>
   </main>
   <footer class="container footer">
-    <a class="logo" href="#top" aria-label="Север, главная"><span aria-hidden="true">✳</span> СЕВЕР</a>
-    <p>Ушанки и шапки</p>
-    <a href="#catalog">К каталогу</a>
+    <a class="logo" href="#top" aria-label="Нуршоп, басты бет" data-label="home"><span aria-hidden="true">✳</span> Нуршоп</a>
+    <p data-text="footer">Құлақшындар мен бас киімдер</p>
+    <a href="#catalog" data-text="backToCatalog">Каталогқа өту</a>
   </footer>
   <div class="toast" id="toast" role="status"></div>
   <dialog class="drawer" id="cart" aria-labelledby="cart-title">
     <div class="drawer-inner">
       <div class="drawer-header">
-        <h2 id="cart-title">Корзина</h2>
-        <form method="dialog"><button class="icon-button" type="submit" aria-label="Закрыть корзину" autofocus>×</button></form>
+        <h2 id="cart-title" data-text="cart">Себет</h2>
+        <form method="dialog"><button class="icon-button" type="submit" aria-label="Себетті жабу" data-label="closeCart" autofocus>×</button></form>
       </div>
       <div class="cart-lines" id="cart-lines"></div>
       <div class="drawer-footer" id="drawer-footer" hidden>
-        <div class="total"><span>Итого</span><strong id="total">0 ₸</strong></div>
-        <button class="button primary" id="copy-order" type="button">Скопировать список</button>
-        <a class="button primary" id="send-order" target="_blank" rel="noopener noreferrer" hidden>Отправить заказ в WhatsApp</a>
+        <div class="total"><span data-text="total">Жалпы сома</span><strong id="total">0 ₸</strong></div>
+        <button class="button primary" id="copy-order" type="button" data-text="copy">Тізімді көшіру</button>
+        <a class="button primary" id="send-order" target="_blank" rel="noopener noreferrer" data-text="send" hidden>Тапсырысты WhatsApp арқылы жіберу</a>
         <p class="copy-feedback" id="copy-feedback" role="status"></p>
-        <textarea id="order-text" aria-label="Текст заказа" readonly hidden></textarea>
+        <textarea id="order-text" aria-label="Тапсырыс мәтіні" data-label="orderText" readonly hidden></textarea>
       </div>
     </div>
   </dialog>
